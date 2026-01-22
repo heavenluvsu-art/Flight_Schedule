@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(120deg, #f6e9ef, #fdeff5);
+    color: #3b1f2b;
+}
+
+header, footer {
+    background: #8b2f5b;
+    color: #fff;
+    text-align: center;
+    padding: 24px;
+}
+
+header h1 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+header p {
+    opacity: 0.9;
+}
+header {
+    padding: 40px 6%;
+}
+
+.header-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-left h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+.header-left p {
+    opacity: 0.9;
+    margin-top: 6px;
+}
+
+.header-right {
+    text-align: right;
+}
+
+.header-right h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.header-right p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+
+main {
+    padding: 40px 6%;
+}
+
+.section-title {
+    grid-column: 1 / -1;
+    font-size: 1.7rem;
+    margin: 35px 0 18px;
+    color: #8b2f5b;
+    border-left: 6px solid #d16c9f;
+    padding-left: 14px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 18px 35px rgba(139, 47, 91, 0.25);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 25px 45px rgba(139, 47, 91, 0.35);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 16px 18px 6px;
+    color: #8b2f5b;
+    font-size: 1.25rem;
+}
+
+.card p {
+    padding: 4px 18px;
+    font-size: 0.95rem;
+}
+
+.card p:nth-of-type(2) {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #3b1f2b;
+}
+
+.card small {
+    color: #6b3a4a;
+}
+
+.duration {
+    background: linear-gradient(135deg, #f2c1d9, #e6a2c2);
+    color: #5a1e3a;
+    margin: 18px;
+    padding: 12px;
+    border-radius: 14px;
+    font-weight: 700;
+    text-align: center;
+}
+
+footer {
+    margin-top: 60px;
+    font-size: 0.9rem;
+    opacity: 0.95;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.4rem;
+    }
+}
+
+
+.other-timezones {
+    grid-column: 1 / -1;
+    margin-top: 30px;
+}
+
+.timezone-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.timezone-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 14px 30px rgba(139, 47, 91, 0.22);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timezone-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 38px rgba(139, 47, 91, 0.32);
+}
+
+.timezone-card h4 {
+    font-size: 1.1rem;
+    color: #8b2f5b;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.timezone-card p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #3b1f2b;
+    margin-bottom: 6px;
+}
+
+.timezone-card small {
+    font-size: 0.8rem;
+    color: #6b3a4a;
+}
